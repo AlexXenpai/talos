@@ -1,0 +1,16 @@
+zaman_sn,hiz_kmh,engel_mesafesi_m,serit_sapma_m,sensor_tipi
+1,22.5,34.2,0.08,LiDAR
+2,28.0,29.5,0.10,LiDAR
+3,35.4,24.1,0.12,LiDAR
+4,41.2,18.6,0.09,Kamera+LiDAR
+5,44.8,14.3,0.15,Kamera+LiDAR
+6,42.0,9.8,0.18,LiDAR
+7,36.5,6.4,0.21,LiDAR
+8,25.0,,0.14,LiDAR
+9,18.2,3.1,0.11,Ultrasonik+LiDAR
+10,12.4,2.4,0.07,Ultrasonik+LiDAR
+11,15.8,5.9,0.06,Kamera+LiDAR
+12,24.6,12.7,0.05,LiDAR
+13,33.1,19.4,0.08,LiDAR
+14,39.0,26.8,0.09,Kamera+LiDAR
+15,43.5,31.5,0.07,LiDAR
